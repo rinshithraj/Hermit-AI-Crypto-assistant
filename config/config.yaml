@@ -1,0 +1,82 @@
+# Hermit AI Configuration File
+# Updated for MongoDB + Online Data + Gemini GUI
+
+APP_NAME: "Hermit AI"
+VERSION: "2.0.0"
+DEBUG: true
+
+# AI Model Configuration
+AI:
+  MODEL: "llama3"
+  MODEL_PATH: "ollama"
+  TEMPERATURE: 0.7
+  MAX_TOKENS: 1024
+  TIMEOUT: 60
+
+# Voice Configuration
+VOICE:
+  ENABLED: true
+  ENGINE: "pyttsx3"
+  RATE: 150
+  VOLUME: 1.0
+  LANGUAGE: "en-US"
+  RECOGNITION_ENGINE: "google"
+
+# MongoDB Configuration (temporary database)
+DATABASE:
+  TYPE: "mongodb"
+  MONGO_URI: "mongodb+srv://hermit_ai:hermit10005ai@cluster0.g1cpsou.mongodb.net/hermit_ai?retryWrites=true&w=majority&appName=Cluster0"
+  MONGO_DB_NAME: "hermit_ai"
+  AUTO_BACKUP: true
+  BACKUP_PATH: "./data/backups"
+
+# Online Crypto Data Configuration
+ONLINE_DATA:
+  ENABLED: true
+  PROVIDER: "coingecko"
+  API_BASE: "https://api.coingecko.com/api/v3"
+  UPDATE_INTERVAL: 3600
+  FALLBACK_OFFLINE: true
+
+# Offline Crypto Data Configuration
+CRYPTO_DATA:
+  OFFLINE_MODE: true
+  DATA_PATH: "./data/crypto"
+  AUTO_LOAD_ON_STARTUP: true
+
+# API Configuration (Optional)
+API:
+  ENABLED: false
+  HOST: "127.0.0.1"
+  PORT: 8000
+  DEBUG: true
+
+# UI Configuration - Gemini Style
+UI:
+  THEME: "gemini_dark"
+  STYLE: "gemini"
+  FONT_SIZE: 14
+  WINDOW_WIDTH: 1200
+  WINDOW_HEIGHT: 800
+  SHOW_SIDEBAR: true
+
+# Greetings Configuration
+GREETINGS:
+  ENABLED: true
+  RESPONSES:
+    - "Hello! I'm Hermit AI, your crypto assistant. How can I help you?"
+    - "Hi there! Ready to discuss cryptocurrencies?"
+    - "Greetings! What crypto topic interests you today?"
+    - "Hello! I'm here to help with crypto information."
+
+# Logging Configuration
+LOGGING:
+  LEVEL: "INFO"
+  FORMAT: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  FILE: "./logs/hermit_ai.log"
+
+# Performance
+PERFORMANCE:
+  CACHE_RESPONSES: true
+  MAX_CACHE_SIZE: 1000
+  ENABLE_PROFILING: false

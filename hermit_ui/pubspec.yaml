@@ -1,0 +1,27 @@
+name: hermit_ui
+description: "Hermit AI - Gold & Black Desktop UI"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  http: ^1.1.0
+  flutter_markdown: ^0.6.18
+  google_fonts: ^6.1.0
+  window_manager: ^0.4.0
+  shared_preferences: ^2.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/

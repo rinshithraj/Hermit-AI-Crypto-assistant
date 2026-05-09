@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+*.pyo
+.env
+venv/
+.venv/
+
+# Flutter
+hermit_ui/build/
+hermit_ui/.dart_tool/
+hermit_ui/.packages
+hermit_ui/.pub/
+hermit_ui/pubspec.lock
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Data & backups
+data/*.db
+data/*.json
+data/backups/
+
+# Old/legacy directories
+flutter_ui/
+gui/
+cli/
+
+# Temporary/reference docs
+*.md
+!README.md
+!docs/MONGODB_SETUP.md
+!docs/DEPLOY_LINUX_SERVER.md
+
+# Logs
+*.log
